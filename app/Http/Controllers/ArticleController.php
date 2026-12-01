@@ -10,6 +10,7 @@ class ArticleController extends Controller
     {
         $articles = Article::with(['coverImage', 'tags'])
             ->whereNotNull('published_at')
+            ->where('published_at', '<=', now())
             ->latest('published_at')
             ->get();
 
@@ -23,6 +24,8 @@ class ArticleController extends Controller
         $tagIds = $article->tags->pluck('id');
 
         $relatedArticles = Article::where('id', '!=', $article->id)
+            ->whereNotNull('published_at')
+            ->where('published_at', '<=', now())
             ->whereHas('tags', function ($query) use ($tagIds) {
                 $query->whereIn('tags.id', $tagIds);
             })

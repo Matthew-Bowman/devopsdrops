@@ -136,6 +136,7 @@ Route::get('/sitemap.xml', function () {
 
     Article::query()
         ->whereNotNull('published_at')
+        ->where('published_at', '<=', now())
         ->each(function ($article) use ($sitemap) {
 
             $sitemap->add(

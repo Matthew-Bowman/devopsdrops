@@ -11,6 +11,7 @@ class HomeController extends Controller
     {
         $articles = Article::with(['coverImage', 'tags'])
             ->whereNotNull('published_at')
+            ->where('published_at', '<=', now())
             ->latest('published_at')
             ->limit(6)
             ->get();
