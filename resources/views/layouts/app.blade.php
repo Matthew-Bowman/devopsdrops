@@ -13,6 +13,8 @@
 
     <meta name="description" content="@yield('description', 'DevOps tutorials, guides and infrastructure articles.')">
 
+    <link rel="canonical" href="@yield('canonical', url()->current())">
+
     <meta property="og:title" content="@yield('og_title', config('app.name'))">
     <meta property="og:description" content="@yield('og_description', 'DevOps guides, tutorials, and infrastructure articles.')">
     <meta property="og:type" content="@yield('og_type', 'website')">
