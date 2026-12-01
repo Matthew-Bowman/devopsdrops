@@ -155,6 +155,19 @@
 
     <img style="aspect-ratio: 16/9; object-fit: cover;" src="{{ $article->coverImage->url('N') }}" alt="{{ $article->coverImage->alt_text }}">
 
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6441721765128274"
+        crossorigin="anonymous"></script>
+    <!-- Article - In Content -->
+    <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-6441721765128274"
+        data-ad-slot="1109173625"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+
     <div class="article-content max-w-none">
         {!! $article->content !!}
     </div>
