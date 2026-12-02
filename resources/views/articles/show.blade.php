@@ -64,6 +64,88 @@
         border-radius: 0;
         font-size: inherit;
     }
+
+
+    /* Article tables */
+    .article-content table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        margin: 1.5rem 0 2rem;
+        background: #111827;
+        border: 1px solid #374151;
+        border-radius: 0.6rem;
+        overflow: hidden;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    /* Table headings */
+    .article-content thead {
+        background: #1f2937;
+    }
+
+    .article-content th {
+        color: #f9fafb;
+        font-weight: 600;
+        text-align: left;
+        padding: 0.9rem 1rem;
+        border-bottom: 1px solid #4b5563;
+        white-space: nowrap;
+    }
+
+    /* Table cells */
+    .article-content td {
+        color: #d1d5db;
+        padding: 0.85rem 1rem;
+        border-bottom: 1px solid #374151;
+        vertical-align: top;
+    }
+
+    /* Alternating rows */
+    .article-content tbody tr:nth-child(even) {
+        background: #172033;
+    }
+
+    /* Hover effect */
+    .article-content tbody tr:hover {
+        background: #1e293b;
+    }
+
+    /* Remove border from final row */
+    .article-content tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    /* First column emphasis */
+    .article-content tbody td:first-child {
+        color: #93c5fd;
+        font-weight: 600;
+    }
+
+    /* Inline code inside tables */
+    .article-content table code {
+        background: #1f2937;
+        color: #7dd3fc;
+        padding: 0.15rem 0.4rem;
+        border-radius: 0.25rem;
+        font-size: 0.9em;
+    }
+
+    /* Responsive tables */
+    @media (max-width: 640px) {
+        .article-content table {
+            display: block;
+            overflow-x: auto;
+            white-space: nowrap;
+            font-size: 0.875rem;
+        }
+
+        .article-content th,
+        .article-content td {
+            padding: 0.7rem 0.8rem;
+        }
+    }
 </style>
 
 <script type="application/ld+json">
